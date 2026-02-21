@@ -1,0 +1,25 @@
+{
+  "AUTH_TOKEN": "1234567890",
+  "SERVER": {
+    "url": "http://localhost:8000",
+    "bind": "0.0.0.0",
+    "port": 8000
+  },
+  "DATABASE": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "ogc_user",
+    "password": "ogc_pass",
+    "name": "ogc"
+  },
+  "CORS": {
+    "origins": ["*"],
+    "methods": ["GET", "POST", "DELETE", "OPTIONS"],
+    "allow_credentials": false
+  },
+  "RATE_LIMIT": {
+    "enabled": true,
+    "default": "100/minute",
+    "per_endpoint": {}
+  }
+}
